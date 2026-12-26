@@ -1,7 +1,7 @@
 const loader = document.querySelector(".loader");
 if (loader) {
   const hideLoader = () => {
-    window.setTimeout(() => loader.classList.add("done"), 2200);
+    window.setTimeout(() => loader.classList.add("done"), 4200);
   };
   if (document.readyState === "complete") {
     hideLoader();
