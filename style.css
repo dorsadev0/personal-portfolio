@@ -9,8 +9,8 @@ a{color:inherit;text-decoration:none}
 .loader-mark{font:600 42px var(--font);letter-spacing:5px;color:#dce4ee}
 .loader-mark span,.brand span,.title-star{color:#9eafc4}
 .loader-line{display:none}
-.cursor-glow{position:fixed;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(119,153,190,.09),transparent 68%);pointer-events:none;transform:translate(-50%,-50%);z-index:0;opacity:0}
-@media(hover:hover){.cursor-glow{opacity:1}}
+.cursor-glow{position:fixed;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(119,153,190,.045),transparent 68%);pointer-events:none;transform:translate(-50%,-50%);z-index:0;opacity:0}
+@media(hover:hover){.cursor-glow{opacity:.7}}
 .site-header{height:78px;padding:0 6vw;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:rgba(5,8,13,.9);backdrop-filter:blur(16px);z-index:10}
 .brand{font:600 22px var(--font);letter-spacing:3px;white-space:nowrap}.brand span{font-size:13px;margin-left:7px}
 .main-nav{display:flex;gap:clamp(18px,3.2vw,52px);align-items:center}
@@ -78,3 +78,6 @@ body.fa .project-links{align-items:flex-start}body.fa .contact-title h2{font-fam
 #contact .contact-title{display:block!important;width:100%!important;text-align:center!important;}
 #contact .contact-title h2{font-size:clamp(22px,2.2vw,28px)!important;font-weight:400!important;line-height:1.6!important;}
 #contact .contact-links{display:flex!important;flex-direction:column!important;width:min(100%,440px)!important;margin:0 auto!important;}
+
+/* Use Yekan consistently for all Persian-mode text while preserving the Latin wordmark. */
+body.fa :not(.brand):not(.brand *){font-family:var(--fa)!important;}
