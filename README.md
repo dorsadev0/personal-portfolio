@@ -1,31 +1,39 @@
-# DORSA Portfolio
+# DORSA | پورتفولیوی شخصی
 
-A bilingual (English / Persian) personal portfolio starter with a dark navy, black and silver visual identity.
+این وب‌سایت، پورتفولیوی شخصی من، درسا، با هدف معرفی مهارت‌ها و مسیر من در دنیای توسعه وب طراحی و ساخته شده است.
 
-## Run locally
-1. Extract the ZIP.
-2. Open `index.html` in your browser.
+در طراحی این وب‌سایت تلاش کرده‌ام سادگی، زیبایی بصری و تجربه کاربری را در کنار هم قرار دهم.
 
-No build tools or package installation are required.
+## ✦ مشاهده وب‌سایت
 
-## Before publishing
-- Replace `YOUR_EMAIL@example.com` in `index.html` with your preferred contact email.
-- Add any social profile links you want to show.
-- Review the About section and adjust the wording so it reflects your own voice.
-- The Diamond Gallery project links to its live website and GitHub repository.
-- The Travel Website card currently links to its GitHub repository only.
+[مشاهده پورتفولیو](https://dorsadev0.github.io/personal-portfolio/)
 
-## Included interactions
-- Short intro/loading animation
-- Subtle floating diamond artwork
-- Scroll reveal for content sections
-- Hover transitions on skill and project cards
-- Desktop cursor glow
-- English / Persian language toggle
-- Mobile navigation
-- Reduced-motion accessibility support
+## ✦ درباره من
 
-## Files
-- `index.html` — page structure and content
-- `style.css` — layout, responsive styling and motion
-- `script.js` — language toggle and interactions
+من درسا هستم؛ توسعه‌دهنده وب با علاقه به طراحی و ساخت وب‌سایت‌های مدرن، واکنش‌گرا و کاربردی.
+
+از تبدیل ایده‌ها به تجربه‌های دیجیتال جذاب لذت می‌برم و همواره در مسیر یادگیری و ارتقای مهارت‌هایم قدم برمی‌دارم.
+
+## ✦ امکانات وب‌سایت
+
+- پشتیبانی از زبان فارسی و انگلیسی
+- طراحی واکنش‌گرا برای موبایل و دسکتاپ
+- ظاهر مدرن با تم تیره
+- انیمیشن‌ها و تعاملات ظریف
+- بخش معرفی، مهارت‌ها و راه‌های ارتباطی
+
+## ✦ تکنولوژی‌های استفاده‌شده
+
+- HTML
+- CSS
+- JavaScript
+
+## ✦ راه‌های ارتباطی
+
+- [گیت‌هاب](https://github.com/dorsadev0)
+- [لینکدین](https://www.linkedin.com/in/dorsa-dar-75ba4a42a/)
+- [تلگرام](https://t.me/FIRSTFRAMEWEB)
+
+---
+
+طراحی و توسعه با عشق، توسط درسا ✦
