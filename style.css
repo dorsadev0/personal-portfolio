@@ -72,3 +72,9 @@ body.fa .project-links{align-items:flex-start}body.fa .contact-title h2{font-fam
 .content-section{padding-top:75px;padding-bottom:70px}.section-heading{margin-bottom:32px}.section-heading h2{font-size:30px}.about-grid{grid-template-columns:1fr;gap:22px;padding-left:0}.about-lead{font-size:34px}.skills-list{gap:9px}.skill{min-height:78px;padding:0 12px;gap:9px}.skill>span:nth-child(2){font-size:12px}.projects-grid{grid-template-columns:1fr;gap:18px}.project-visual{height:205px}.project-info{padding:20px}
 .contact-section{min-height:calc(100vh - 68px);gap:22px;padding-top:75px;padding-bottom:75px}.contact-links{width:min(100%,420px);gap:10px}.contact-title h2{font-size:25px}.social-link{padding:11px 13px;gap:11px}.social-link strong{font-size:12px}.social-icon{width:30px;height:30px;flex-basis:30px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}.cursor-glow{display:none}}
+
+/* Contact page layout: keep heading above the social links on every screen. */
+#contact.contact-section{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:26px!important;text-align:center!important;}
+#contact .contact-title{display:block!important;width:100%!important;text-align:center!important;}
+#contact .contact-title h2{font-size:clamp(22px,2.2vw,28px)!important;font-weight:400!important;line-height:1.6!important;}
+#contact .contact-links{display:flex!important;flex-direction:column!important;width:min(100%,440px)!important;margin:0 auto!important;}
