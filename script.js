@@ -1,8 +1,13 @@
 const loader = document.querySelector(".loader");
 if (loader) {
-  window.addEventListener("load", () => {
-    window.setTimeout(() => loader.classList.add("done"), 550);
-  });
+  const hideLoader = () => {
+    window.setTimeout(() => loader.classList.add("done"), 1350);
+  };
+  if (document.readyState === "complete") {
+    hideLoader();
+  } else {
+    window.addEventListener("load", hideLoader, { once: true });
+  }
 }
 
 // The portfolio has no footer year element; keep this optional.
